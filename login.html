@@ -39,6 +39,20 @@ button{
 <input type="password" placeholder="Password">
 <button>Login</button>
 </div>
+  
+  <script>
+function login(){
+ let username = document.querySelector("input[type='text']").value;
+ let password = document.querySelector("input[type='password']").value;
+
+ if(username != "" && password != ""){
+   window.location.href="index.html";
+ }
+ else{
+   alert("Username aur Password bharo");
+ }
+}
+</script>
 
 </body>
 </html>
